@@ -1,0 +1,10 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:gui.xaero_deathpoint_old:D:2311:-28:-1307:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:gui.xaero_deathpoint_old:D:2300:-27:-1324:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:civilicition:C:2301:-27:-1296:2:false:0:gui.xaero_default:false:0:0:false
+waypoint:shu:S:-1360:63:-49:9:false:0:gui.xaero_default:false:0:0:false
+waypoint:boss:B:-1680:106:-513:0:false:0:gui.xaero_default:false:0:0:false
+waypoint:lie:L:1060:70:180:3:false:0:gui.xaero_default:false:0:0:false
+waypoint:末影:末:1816:-6:-253:5:false:0:gui.xaero_default:false:0:0:false
